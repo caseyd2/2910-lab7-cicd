@@ -88,7 +88,7 @@ public class LibraryServiceTests
         });
 
         // Assert
-        Assert.AreEqual("Wrong Title", service.GetBook(book.Id)!.Title);
+        Assert.AreEqual("Updated Title", service.GetBook(book.Id)!.Title);
         Assert.AreEqual("Updated Author", service.GetBook(book.Id)!.Author);
         Assert.AreEqual("9876543210", service.GetBook(book.Id)!.ISBN);
     }
